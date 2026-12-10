@@ -7,4 +7,3 @@
 - Web_Development
 - 📫 How to reach me ...
 - Email id -> vs69520@gmail.com
-Contact no. -> 9479944658
